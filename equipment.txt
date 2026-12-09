@@ -1,0 +1,3 @@
+# type|id|name|category|availability|extra
+IT|1|monitor|hardware|Available|INPLAY
+IT|2|keyboard|input|Available|Gamdias
